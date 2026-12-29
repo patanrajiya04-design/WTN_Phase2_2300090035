@@ -35,7 +35,7 @@ A secure banking application built with a **React** frontend and **Spring Boot m
 
 ## Screenshots
 
-Taken from a local run with demo customers.
+The interface follows a neoclassical style (midnight blue and gilt, Cinzel and EB Garamond type, a colonnade at sign-in). Screenshots are from a local run with demo customers.
 
 | Sign in | My accounts |
 |:--:|:--:|
