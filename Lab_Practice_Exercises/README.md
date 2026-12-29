@@ -159,4 +159,3 @@ Day-XX-Topic/
 * **Ports:** Spring services use 8080-8083 and Eureka 8761; React uses 5173 and Angular 4200.
 * **Tests:** run `./mvnw test` in a Spring project or `npm test` in a front-end project. They need no database or Kafka.
 * **Screenshots:** Days 01-08 need Postman or Workbench screenshots that must be taken on your own machine while following the day's steps.
-* **Honest note:** this repository was prepared with the help of an AI assistant, then compiled, tested and run. Follow your institute's rules for AI help in graded work, and make sure you can explain every part yourself.

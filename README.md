@@ -73,5 +73,3 @@ Each day folder and the capstone has its own run instructions.
 ---
 
 > **Please do not copy.** All rights reserved. This repository is one student's lab submission, published only for review. Copying it, or handing it in as your own work, is not allowed. See [LICENSE](LICENSE).
-
-**Note:** this repository was prepared with the help of an AI assistant, then compiled, tested and run. Follow your institute's rules for AI help in graded work, and make sure you can explain every part yourself.
