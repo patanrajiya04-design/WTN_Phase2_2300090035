@@ -28,7 +28,7 @@
 
 ## Quick start
 
-> Every day is a **standalone project**. Open a folder, read its `README.md`, copy the commands. Nothing depends on another folder the capstone is in [Capstone_Project](../Capstone_Project).
+> Every day is a **standalone project**. Open a folder, read its `README.md`, copy the commands. Nothing depends on another folder. The capstone is separate, in [Capstone_Project](../Capstone_Project).
 
 ```bash
 git clone https://github.com/patanrajiya04-design/WTN_Phase2_230090035.git

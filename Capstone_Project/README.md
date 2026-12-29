@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/MySQL-8+-4479A1?logo=mysql&logoColor=white&style=flat-square" alt="MySQL">
   <img src="https://img.shields.io/badge/Kafka-events-231F20?logo=apachekafka&style=flat-square" alt="Kafka">
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React">
-  <img src="https://img.shields.io/badge/tests-26%20passing-1d7f4d?style=flat-square" alt="26 tests">
+  <img src="https://img.shields.io/badge/tests-28%20passing-1d7f4d?style=flat-square" alt="28 tests">
 </p>
 
 # Banking and Financial Management System
@@ -176,11 +176,13 @@ These are practice defaults. For real use set `ADMIN_PASSWORD`, `JWT_SECRET` and
 | GET `/customers` | admin | all customers |
 | GET, POST, PUT, DELETE `/beneficiaries` | customer | manage beneficiaries |
 | POST, GET `/accounts` | customer | open and list accounts |
-| GET `/accounts/{number}/balance` | owner or admin | balance |
+| GET `/accounts/{number}`, `/accounts/{number}/balance` | owner or admin | account details, balance |
+| GET `/accounts/lookup/{number}` | signed in | holder name, to check a beneficiary |
 | POST `/accounts/{number}/deposit`, `/withdraw` | owner | move cash |
 | PUT `/accounts/{number}/status` | admin (owner may close an empty account) | freeze, unfreeze, close |
 | GET `/accounts/admin/all`, `/accounts/admin/summary` | admin | dashboard |
 | POST, GET `/transfers` | customer | send money, own transfers |
+| GET `/transfers/{reference}` | owner or admin | one transfer by its reference number |
 | GET `/transfers/admin/all` | admin | all transfers |
 | GET `/transactions` | signed in | own history |
 | GET `/transactions/admin/report` | admin | totals by type |
@@ -209,7 +211,7 @@ cd Backend && ./mvnw test
 cd Frontend && npm test
 ```
 
-23 backend tests (JUnit 5, Mockito, MockMvc) and 3 frontend tests (Vitest) passed.
+23 backend tests (JUnit 5, Mockito, MockMvc) and 5 frontend tests (Vitest, including 2 for the demo mode) passed.
 
 ## 9. Known limits
 
@@ -234,4 +236,5 @@ Capstone_Project/
 │   └── scripts/                 start and stop
 └── Frontend/
     └── src/                     pages, components, API client
+        └── demoApi.js           sample data used only by the live demo
 ```
