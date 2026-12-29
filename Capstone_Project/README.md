@@ -12,48 +12,63 @@
 
 # Banking and Financial Management System
 
-A secure banking application built with a **React** frontend and **Spring Boot microservices**, using **JWT** security, **MySQL** and **Apache Kafka**.
+A banking application built with a **React** frontend and **Spring Boot microservices**, secured with **JWT**, storing data in **MySQL** and passing events through **Apache Kafka**.
 
-> **Case study:** a customer transfers ₹5,000 from one account to another. The system validates the balance, processes the transaction and generates a reference number.
+<p align="center"><a href="https://patanrajiya04-design.github.io/WTN_Phase2_230090035/"><img src="https://img.shields.io/badge/▶%20Open%20the%20live%20demo-c9a45c?style=for-the-badge" alt="Open the live demo"></a></p>
 
-> **[Open the live demo](https://patanrajiya04-design.github.io/WTN_Phase2_230090035/)** — the frontend with made-up data, running entirely in your browser. There is no server, database or Kafka behind it; to see the real backend, follow [Run it](#4-run-it).
+> The live demo is the frontend only, with made-up data that stays in your browser. There is no server, database or Kafka behind it. To run the real backend, see [Run it](#4-run-it).
 
 ## Contents
 
-[Features](#features) · [Screenshots](#screenshots) · [Architecture](#1-architecture) · [Transfer flow](#2-the-case-study-transfer-5000) · [Install](#3-install-once) · [Run](#4-run-it) · [Logins](#5-logins) · [API](#6-api-all-through-httplocalhost8080api) · [Security](#7-security) · [Tests](#8-tests) · [Limits](#9-known-limits) · [Structure](#project-structure)
+[Case study](#case-study) · [Try the demo](#try-the-demo) · [Screenshots](#screenshots) · [Features](#features) · [Architecture](#1-architecture) · [Transfer flow](#2-the-case-study-transfer-5000) · [Install](#3-install-once) · [Run](#4-run-it) · [Logins](#5-logins) · [API](#6-api-all-through-httplocalhost8080api) · [Security](#7-security) · [Tests](#8-tests) · [Limits](#9-known-limits) · [Structure](#project-structure)
 
-## Features
+## Case study
 
-| Module | What the user can do |
-|---|---|
-| Registration and login | Sign up as a customer, sign in with JWT |
-| Accounts | Open savings or current accounts, close an empty one |
-| Balance | See the live balance of each account |
-| Money transfer | Send money and receive a reference number |
-| Deposit and withdrawal | Add or take out money |
-| Transaction history | View all entries, filtered by account |
-| Beneficiaries | Add, rename and remove saved payees |
-| Admin dashboard | Totals, reports, customers, freeze or unfreeze accounts |
+A customer transfers **₹5,000** from one account to another. The system checks the balance, moves the money and returns a reference number.
+
+<p align="center"><img src="images/03-transfer.jpg" alt="Transfer successful, with reference number" width="760"></p>
+
+## Try the demo
+
+1. Open the [live demo](https://patanrajiya04-design.github.io/WTN_Phase2_230090035/) and press **Enter as customer**.
+2. Go to **Transfer**, pick the saved beneficiary, enter `5000` and press **Send money**.
+3. Look at **History** and **Notifications**.
+4. Log out and press **Enter as admin** to see the dashboard.
 
 ## Screenshots
 
-The interface follows a neoclassical style (midnight blue and gilt, Cinzel and EB Garamond type, a colonnade at sign-in). Screenshots are from a local run with demo customers.
+Taken from the live demo. The design is neoclassical: midnight blue and gilt, Cinzel and EB Garamond type, and a colonnade at sign-in.
 
 | Sign in | My accounts |
 |:--:|:--:|
-| <img src="images/01-login.jpg" alt="Login page" width="420"> | <img src="images/02-accounts.jpg" alt="Accounts page with balance, deposit and withdraw" width="420"> |
+| <img src="images/01-login.jpg" alt="Sign in" width="420"> | <img src="images/02-accounts.jpg" alt="My accounts" width="420"> |
+| One page to sign in or register. The demo adds two one-click entries. | Balance, deposit, withdraw and open a new account. |
 
-| Transfer of ₹5,000 with reference number | Admin dashboard |
+| Money transfer | Transaction history |
 |:--:|:--:|
-| <img src="images/03-transfer.jpg" alt="Successful transfer showing the reference number" width="420"> | <img src="images/04-admin.jpg" alt="Admin dashboard with totals and reports" width="420"> |
+| <img src="images/03-transfer.jpg" alt="Money transfer" width="420"> | <img src="images/05-history.jpg" alt="Transaction history" width="420"> |
+| ₹5,000 sent, with its reference number. | Every entry with the balance after it. |
 
-| Transaction history | Beneficiaries |
+| Beneficiaries | Notifications |
 |:--:|:--:|
-| <img src="images/05-history.jpg" alt="Transaction history table" width="420"> | <img src="images/06-beneficiaries.jpg" alt="Saved beneficiaries" width="420"> |
+| <img src="images/06-beneficiaries.jpg" alt="Beneficiaries" width="420"> | <img src="images/07-notifications.jpg" alt="Notifications" width="420"> |
+| Saved payees: add, rename, remove. | A message for every movement of money. |
 
-| Notifications | My profile |
+| My profile | Admin dashboard |
 |:--:|:--:|
-| <img src="images/07-notifications.jpg" alt="Notification messages" width="420"> | <img src="images/08-profile.jpg" alt="Profile form" width="420"> |
+| <img src="images/08-profile.jpg" alt="My profile" width="420"> | <img src="images/04-admin.jpg" alt="Admin dashboard" width="420"> |
+| Name, email, phone and address. | Totals, report, accounts and customers. |
+
+## Features
+
+| Module | Customer | Admin |
+|---|---|---|
+| Registration and login | Sign up and sign in with JWT | Sign in |
+| Accounts | Open savings or current accounts, close an empty one | See all, freeze or unfreeze |
+| Money | Deposit, withdraw, transfer with a reference number | See all transfers |
+| History | Own entries, filtered by account | Totals by type |
+| Beneficiaries | Add, rename, remove | |
+| Profile and notifications | Edit profile, read messages | See all customers |
 
 ## 1. Architecture
 

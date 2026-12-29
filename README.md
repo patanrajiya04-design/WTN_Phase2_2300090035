@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://patanrajiya04-design.github.io/WTN_Phase2_230090035/"><b>Live demo</b></a> ·
   <a href="#repository-structure">Structure</a> ·
   <a href="#capstone-project">Capstone</a> ·
   <a href="#lab-practice-exercises">Lab exercises</a> ·
@@ -38,6 +39,15 @@ WTN_Phase2_230090035
 
 A secure banking application where customers manage accounts, transfer money and follow their transactions, and an admin monitors the bank through a dashboard.
 
+<p align="center"><a href="https://patanrajiya04-design.github.io/WTN_Phase2_230090035/"><img src="Capstone_Project/images/02-accounts.jpg" alt="Accounts page of the live demo" width="760"></a></p>
+
+**[Open the live demo →](https://patanrajiya04-design.github.io/WTN_Phase2_230090035/)** (frontend with made-up data, no backend)
+
+| Money transfer | Admin dashboard |
+|:--:|:--:|
+| <img src="Capstone_Project/images/03-transfer.jpg" alt="Money transfer" width="420"> | <img src="Capstone_Project/images/04-admin.jpg" alt="Admin dashboard" width="420"> |
+| Reference number for every transfer. | Totals, report and accounts. |
+
 | Area | Used |
 |---|---|
 | Frontend | React, React Router, Vite |
@@ -47,9 +57,7 @@ A secure banking application where customers manage accounts, transfer money and
 | Messaging | Apache Kafka |
 | Quality | JUnit, Mockito, Vitest, Swagger / OpenAPI |
 
-**[Read the project guide →](Capstone_Project/README.md)**
-
-**[Open the live demo →](https://patanrajiya04-design.github.io/WTN_Phase2_230090035/)** (frontend with made-up data, no backend)
+**[Read the project guide, with all screenshots →](Capstone_Project/README.md)**
 
 ## Lab practice exercises
 
