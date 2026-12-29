@@ -18,7 +18,7 @@ A secure banking application built with a **React** frontend and **Spring Boot m
 
 ## Contents
 
-[Features](#features) · [Architecture](#1-architecture) · [Transfer flow](#2-the-case-study-transfer-5000) · [Install](#3-install-once) · [Run](#4-run-it) · [Logins](#5-logins) · [API](#6-api-all-through-httplocalhost8080api) · [Security](#7-security) · [Tests](#8-tests) · [Limits](#9-known-limits) · [Structure](#project-structure)
+[Features](#features) · [Screenshots](#screenshots) · [Architecture](#1-architecture) · [Transfer flow](#2-the-case-study-transfer-5000) · [Install](#3-install-once) · [Run](#4-run-it) · [Logins](#5-logins) · [API](#6-api-all-through-httplocalhost8080api) · [Security](#7-security) · [Tests](#8-tests) · [Limits](#9-known-limits) · [Structure](#project-structure)
 
 ## Features
 
@@ -32,6 +32,18 @@ A secure banking application built with a **React** frontend and **Spring Boot m
 | Transaction history | View all entries, filtered by account |
 | Beneficiaries | Add, rename and remove saved payees |
 | Admin dashboard | Totals, reports, customers, freeze or unfreeze accounts |
+
+## Screenshots
+
+Taken from a local run with demo customers.
+
+| Sign in | My accounts |
+|:--:|:--:|
+| <img src="images/01-login.jpg" alt="Login page" width="420"> | <img src="images/02-accounts.jpg" alt="Accounts page with balance, deposit and withdraw" width="420"> |
+
+| Transfer of ₹5,000 with reference number | Admin dashboard |
+|:--:|:--:|
+| <img src="images/03-transfer.jpg" alt="Successful transfer showing the reference number" width="420"> | <img src="images/04-admin.jpg" alt="Admin dashboard with totals and reports" width="420"> |
 
 ## 1. Architecture
 
