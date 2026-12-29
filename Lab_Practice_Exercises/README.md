@@ -31,8 +31,8 @@
 > Every day is a **standalone project**. Open a folder, read its `README.md`, copy the commands. Nothing depends on another folder. The capstone is separate, in [Capstone_Project](../Capstone_Project).
 
 ```bash
-git clone https://github.com/patanrajiya04-design/WTN_Phase2_230090035.git
-cd WTN_Phase2_230090035/Lab_Practice_Exercises
+git clone https://github.com/patanrajiya04-design/WTN_Phase2_2300090035.git
+cd WTN_Phase2_2300090035/Lab_Practice_Exercises
 ```
 
 | I want to... | Go to |

@@ -61,8 +61,8 @@ JDK 17, MySQL Server with Workbench, Postman, and **Docker Desktop** (the easies
 
 ### 2. Get the code
 ```bash
-git clone https://github.com/patanrajiya04-design/WTN_Phase2_230090035.git
-cd WTN_Phase2_230090035/Lab_Practice_Exercises/Day-12-Kafka-Event-Driven
+git clone https://github.com/patanrajiya04-design/WTN_Phase2_2300090035.git
+cd WTN_Phase2_2300090035/Lab_Practice_Exercises/Day-12-Kafka-Event-Driven
 ```
 
 ### 3. Start Kafka

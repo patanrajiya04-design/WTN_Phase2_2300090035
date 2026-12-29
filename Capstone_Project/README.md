@@ -14,7 +14,7 @@
 
 A banking application built with a **React** frontend and **Spring Boot microservices**, secured with **JWT**, storing data in **MySQL** and passing events through **Apache Kafka**.
 
-<p align="center"><a href="https://patanrajiya04-design.github.io/WTN_Phase2_230090035/"><img src="https://img.shields.io/badge/▶%20Open%20the%20live%20demo-c9a45c?style=for-the-badge" alt="Open the live demo"></a></p>
+<p align="center"><a href="https://patanrajiya04-design.github.io/WTN_Phase2_2300090035/"><img src="https://img.shields.io/badge/▶%20Open%20the%20live%20demo-c9a45c?style=for-the-badge" alt="Open the live demo"></a></p>
 
 > The live demo is the frontend only, with made-up data that stays in your browser. There is no server, database or Kafka behind it. To run the real backend, see [Run it](#4-run-it).
 
@@ -30,7 +30,7 @@ A customer transfers **₹5,000** from one account to another. The system checks
 
 ## Try the demo
 
-1. Open the [live demo](https://patanrajiya04-design.github.io/WTN_Phase2_230090035/) and press **Enter as customer**.
+1. Open the [live demo](https://patanrajiya04-design.github.io/WTN_Phase2_2300090035/) and press **Enter as customer**.
 2. Go to **Transfer**, pick the saved beneficiary, enter `5000` and press **Send money**.
 3. Look at **History** and **Notifications**.
 4. Log out and press **Enter as admin** to see the dashboard.

@@ -1,4 +1,4 @@
-<p align="center"><img src="Capstone_Project/images/repo-banner.svg" alt="WTN Phase 2, roll number 230090035" width="100%"></p>
+<p align="center"><img src="Capstone_Project/images/repo-banner.svg" alt="WTN Phase 2, roll number 2300090035" width="100%"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-17+-orange?logo=openjdk&style=flat-square" alt="Java 17+">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://patanrajiya04-design.github.io/WTN_Phase2_230090035/"><b>Live demo</b></a> ·
+  <a href="https://patanrajiya04-design.github.io/WTN_Phase2_2300090035/"><b>Live demo</b></a> ·
   <a href="#repository-structure">Structure</a> ·
   <a href="#capstone-project">Capstone</a> ·
   <a href="#lab-practice-exercises">Lab exercises</a> ·
@@ -19,12 +19,12 @@
 
 ---
 
-**Rajiya Patan** · Roll number **230090035** · Wipro TalentNext Java Full Stack, Phase 2
+**Rajiya Patan** · Roll number **2300090035** · Wipro TalentNext Java Full Stack, Phase 2
 
 ## Repository structure
 
 ```
-WTN_Phase2_230090035
+WTN_Phase2_2300090035
 ├── Lab_Practice_Exercises/    Day 01 to Day 33 hands-on exercises
 ├── Capstone_Project/
 │   ├── Backend/               Spring Boot microservices
@@ -39,9 +39,9 @@ WTN_Phase2_230090035
 
 A secure banking application where customers manage accounts, transfer money and follow their transactions, and an admin monitors the bank through a dashboard.
 
-<p align="center"><a href="https://patanrajiya04-design.github.io/WTN_Phase2_230090035/"><img src="Capstone_Project/images/02-accounts.jpg" alt="Accounts page of the live demo" width="760"></a></p>
+<p align="center"><a href="https://patanrajiya04-design.github.io/WTN_Phase2_2300090035/"><img src="Capstone_Project/images/02-accounts.jpg" alt="Accounts page of the live demo" width="760"></a></p>
 
-**[Open the live demo →](https://patanrajiya04-design.github.io/WTN_Phase2_230090035/)** (frontend with made-up data, no backend)
+**[Open the live demo →](https://patanrajiya04-design.github.io/WTN_Phase2_2300090035/)** (frontend with made-up data, no backend)
 
 | Money transfer | Admin dashboard |
 |:--:|:--:|
@@ -73,7 +73,7 @@ A secure banking application where customers manage accounts, transfer money and
 ## Getting started
 
 ```bash
-git clone https://github.com/patanrajiya04-design/WTN_Phase2_230090035.git
+git clone https://github.com/patanrajiya04-design/WTN_Phase2_2300090035.git
 ```
 
 Each day folder and the capstone has its own run instructions.

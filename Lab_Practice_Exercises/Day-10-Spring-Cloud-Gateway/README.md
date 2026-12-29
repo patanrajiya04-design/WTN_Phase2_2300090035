@@ -56,8 +56,8 @@ JDK 17, MySQL Server with Workbench, Postman. Follow the **[MySQL setup guide](.
 
 ### 2. Get the code
 ```bash
-git clone https://github.com/patanrajiya04-design/WTN_Phase2_230090035.git
-cd WTN_Phase2_230090035/Lab_Practice_Exercises/Day-10-Spring-Cloud-Gateway
+git clone https://github.com/patanrajiya04-design/WTN_Phase2_2300090035.git
+cd WTN_Phase2_2300090035/Lab_Practice_Exercises/Day-10-Spring-Cloud-Gateway
 ```
 
 ### 3. Put your MySQL password in the three services

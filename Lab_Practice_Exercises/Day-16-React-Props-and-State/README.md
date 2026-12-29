@@ -39,8 +39,8 @@ npm -v
 
 ### 2. Get the code
 ```bash
-git clone https://github.com/patanrajiya04-design/WTN_Phase2_230090035.git
-cd WTN_Phase2_230090035/Lab_Practice_Exercises/Day-16-React-Props-and-State
+git clone https://github.com/patanrajiya04-design/WTN_Phase2_2300090035.git
+cd WTN_Phase2_2300090035/Lab_Practice_Exercises/Day-16-React-Props-and-State
 ```
 
 ### 3. Install the packages and start the application
