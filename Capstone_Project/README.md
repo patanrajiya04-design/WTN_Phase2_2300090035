@@ -45,6 +45,14 @@ Taken from a local run with demo customers.
 |:--:|:--:|
 | <img src="images/03-transfer.jpg" alt="Successful transfer showing the reference number" width="420"> | <img src="images/04-admin.jpg" alt="Admin dashboard with totals and reports" width="420"> |
 
+| Transaction history | Beneficiaries |
+|:--:|:--:|
+| <img src="images/05-history.jpg" alt="Transaction history table" width="420"> | <img src="images/06-beneficiaries.jpg" alt="Saved beneficiaries" width="420"> |
+
+| Notifications | My profile |
+|:--:|:--:|
+| <img src="images/07-notifications.jpg" alt="Notification messages" width="420"> | <img src="images/08-profile.jpg" alt="Profile form" width="420"> |
+
 ## 1. Architecture
 
 ```mermaid
