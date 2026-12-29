@@ -1,5 +1,6 @@
 import { Navigate, NavLink, Route, Routes } from "react-router-dom";
 import { useAuth } from "./auth.jsx";
+import { Laurel } from "./components/Ornaments.jsx";
 import Login from "./pages/Login.jsx";
 import Accounts from "./pages/Accounts.jsx";
 import Transfer from "./pages/Transfer.jsx";
@@ -36,7 +37,7 @@ export default function App() {
   return (
     <>
       <header>
-        <strong>WTN Bank</strong>
+        <strong className="brand"><Laurel size={40} />WTN Bank</strong>
         <nav>
           {pages.map(([path, name]) => <NavLink key={path} to={path} end>{name}</NavLink>)}
         </nav>

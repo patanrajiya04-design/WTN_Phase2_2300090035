@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useAuth } from "../auth.jsx";
 import Notice from "../components/Notice.jsx";
+import { Column, Laurel, Pediment } from "../components/Ornaments.jsx";
 
 const REGISTER_FIELDS = [
   ["fullName", "Full name", { required: true }],
@@ -25,8 +26,14 @@ export default function Login() {
   }
 
   return (
-    <main className="narrow">
-      <h1>WTN Bank</h1>
+    <main className="hall">
+      <Pediment />
+      <div className="colonnade">
+        <Column />
+        <div className="chamber">
+          <Laurel />
+          <h1>WTN Bank</h1>
+          <p className="motto">Private Banking</p>
       <form className="card" onSubmit={submit}>
         <h2>{register ? "Open your login" : "Sign in"}</h2>
         <label>Username<input name="username" autoComplete="username" required /></label>
@@ -44,6 +51,10 @@ export default function Login() {
           {register ? "I already have a login" : "New customer? Register"}
         </button>
       </form>
+        </div>
+        <Column />
+      </div>
+      <div className="steps" aria-hidden="true"><span /><span /><span /></div>
     </main>
   );
 }

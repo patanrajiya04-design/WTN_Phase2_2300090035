@@ -48,6 +48,7 @@ export default function Transfer() {
       <Notice error={error || accounts.error} />
       {receipt && (
         <section className="card receipt" role="status">
+          <span className="seal" aria-hidden="true">✓</span>
           <h2>Transfer successful</h2>
           <p>{rupees(receipt.amount)} sent to account {receipt.toAccount}</p>
           <p>Reference number <strong>{receipt.reference}</strong></p>
