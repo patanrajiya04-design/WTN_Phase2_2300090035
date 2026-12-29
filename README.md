@@ -1,11 +1,74 @@
-# WTN Phase 2 - 230090035
+<p align="center"><img src="Capstone_Project/images/repo-banner.svg" alt="WTN Phase 2, roll number 230090035" width="100%"></p>
 
-Wipro TalentNext Java Full Stack submission by **Rajiya Patan** (roll number 230090035).
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-17+-orange?logo=openjdk&style=flat-square" alt="Java 17+">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?logo=springboot&logoColor=white&style=flat-square" alt="Spring Boot 3.5">
+  <img src="https://img.shields.io/badge/MySQL-8+-4479A1?logo=mysql&logoColor=white&style=flat-square" alt="MySQL">
+  <img src="https://img.shields.io/badge/Kafka-events-231F20?logo=apachekafka&style=flat-square" alt="Kafka">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React 19">
+  <img src="https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white&style=flat-square" alt="Angular 21">
+</p>
 
-| Folder | What is inside |
+<p align="center">
+  <a href="#repository-structure">Structure</a> ·
+  <a href="#capstone-project">Capstone</a> ·
+  <a href="#lab-practice-exercises">Lab exercises</a> ·
+  <a href="#getting-started">Getting started</a>
+</p>
+
+---
+
+**Rajiya Patan** · Roll number **230090035** · Wipro TalentNext Java Full Stack, Phase 2
+
+## Repository structure
+
+```
+WTN_Phase2_230090035
+├── Lab_Practice_Exercises/    Day 01 to Day 33 hands-on exercises
+├── Capstone_Project/
+│   ├── Backend/               Spring Boot microservices
+│   ├── Frontend/              React application
+│   └── README.md              Full project guide
+└── README.md
+```
+
+## Capstone project
+
+### [Banking and Financial Management System](Capstone_Project)
+
+A secure banking application where customers manage accounts, transfer money and follow their transactions, and an admin monitors the bank through a dashboard.
+
+| Area | Used |
 |---|---|
-| [Lab_Practice_Exercises](Lab_Practice_Exercises) | Day-wise hands-on lab, Day 01 to Day 33 (Spring Boot, microservices, React, TypeScript, Angular) |
-| [Capstone_Project](Capstone_Project) | **Banking and Financial Management System**: React frontend, Spring Boot microservices, JWT, MySQL, Kafka |
+| Frontend | React, React Router, Vite |
+| Backend | Spring Boot microservices, API Gateway, Eureka |
+| Security | Spring Security, JWT, role-based access |
+| Data | MySQL, Spring Data JPA |
+| Messaging | Apache Kafka |
+| Quality | JUnit, Mockito, Vitest, Swagger / OpenAPI |
+
+**[Read the project guide →](Capstone_Project/README.md)**
+
+## Lab practice exercises
+
+| Days | Topic |
+|---|---|
+| 01 to 06 | Spring REST, JPA, exception handling, testing, OpenAPI |
+| 07 to 13 | Microservices, Eureka, Gateway, Resilience4J, Kafka |
+| 14 to 23 | React |
+| 24 to 33 | TypeScript and Angular |
+
+**[Browse all exercises →](Lab_Practice_Exercises/README.md)**
+
+## Getting started
+
+```bash
+git clone https://github.com/patanrajiya04-design/WTN_Phase2_230090035.git
+```
+
+Each day folder and the capstone has its own run instructions.
+
+---
 
 > **Please do not copy.** All rights reserved. This repository is one student's lab submission, published only for review. Copying it, or handing it in as your own work, is not allowed. See [LICENSE](LICENSE).
 

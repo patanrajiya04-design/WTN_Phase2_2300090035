@@ -1,35 +1,80 @@
+<p align="center"><img src="images/banner.svg" alt="Banking and Financial Management System" width="100%"></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-17+-orange?logo=openjdk&style=flat-square" alt="Java 17+">
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?logo=springboot&logoColor=white&style=flat-square" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring%20Security-JWT-6DB33F?logo=springsecurity&logoColor=white&style=flat-square" alt="JWT">
+  <img src="https://img.shields.io/badge/MySQL-8+-4479A1?logo=mysql&logoColor=white&style=flat-square" alt="MySQL">
+  <img src="https://img.shields.io/badge/Kafka-events-231F20?logo=apachekafka&style=flat-square" alt="Kafka">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React">
+  <img src="https://img.shields.io/badge/tests-26%20passing-1d7f4d?style=flat-square" alt="26 tests">
+</p>
+
 # Banking and Financial Management System
 
-A secure banking application: customers manage accounts, deposit, withdraw, transfer money, keep beneficiaries, and see their history and notifications. An admin sees a dashboard and reports.
+A secure banking application built with a **React** frontend and **Spring Boot microservices**, using **JWT** security, **MySQL** and **Apache Kafka**.
 
-**React** frontend, **Spring Boot microservices**, **JWT** security, **MySQL**, **Apache Kafka**.
+> **Case study:** a customer transfers ₹5,000 from one account to another. The system validates the balance, processes the transaction and generates a reference number.
+
+## Contents
+
+[Features](#features) · [Architecture](#1-architecture) · [Transfer flow](#2-the-case-study-transfer-5000) · [Install](#3-install-once) · [Run](#4-run-it) · [Logins](#5-logins) · [API](#6-api-all-through-httplocalhost8080api) · [Security](#7-security) · [Tests](#8-tests) · [Limits](#9-known-limits) · [Structure](#project-structure)
+
+## Features
+
+| Module | What the user can do |
+|---|---|
+| Registration and login | Sign up as a customer, sign in with JWT |
+| Accounts | Open savings or current accounts, close an empty one |
+| Balance | See the live balance of each account |
+| Money transfer | Send money and receive a reference number |
+| Deposit and withdrawal | Add or take out money |
+| Transaction history | View all entries, filtered by account |
+| Beneficiaries | Add, rename and remove saved payees |
+| Admin dashboard | Totals, reports, customers, freeze or unfreeze accounts |
 
 ## 1. Architecture
 
+```mermaid
+flowchart LR
+    UI[React app<br/>5173] --> GW[API Gateway<br/>8080, checks JWT]
+    GW --> AUTH[AuthService<br/>8081]
+    GW --> CUST[CustomerService<br/>8082]
+    GW --> ACC[AccountService<br/>8083]
+    GW --> TXN[TransactionService<br/>8084]
+    GW --> FT[FundTransferService<br/>8085]
+    GW --> NOTE[NotificationService<br/>8086]
+    FT --> ACC
+    AUTH -. customer-events .-> K[(Kafka)]
+    ACC -. bank-transactions .-> K
+    K -.-> CUST
+    K -.-> TXN
+    K -.-> NOTE
 ```
-React (5173) ──► API Gateway (8080, checks the JWT)
-                    ├── AuthService          8081   register, login, JWT
-                    ├── CustomerService      8082   profiles, beneficiaries
-                    ├── AccountService       8083   accounts, balance, deposit, withdraw
-                    ├── TransactionService   8084   history and reports
-                    ├── FundTransferService  8085   transfers and reference numbers
-                    └── NotificationService  8086   messages to customers
-All services register in Eureka (8761). Each has its own MySQL database.
 
-Kafka:  AuthService    ── customer-events ──►   CustomerService, NotificationService
-        AccountService ── bank-transactions ──► TransactionService, NotificationService
-```
+All services register in Eureka (port 8761). Each has its own MySQL database.
 
 CustomerService plays the role of the "UserService" in the common architecture.
 
 ## 2. The case study: transfer ₹5,000
 
-1. The browser sends `POST /api/transfers` with a one-time `requestId`.
-2. FundTransferService validates it and creates the reference number (`TXN` + date + 10 characters).
-3. It asks AccountService to move the money. AccountService locks both accounts, checks the owner, status and balance, then debits and credits in **one database transaction**.
-4. After the commit, a Kafka event is published.
-5. TransactionService writes one history line for each account. NotificationService tells both customers.
-6. The screen shows the reference number.
+```mermaid
+sequenceDiagram
+    actor C as Customer
+    participant F as FundTransferService
+    participant A as AccountService
+    participant K as Kafka
+    participant H as History and Notifications
+    C->>F: transfer 5000 (with one-time requestId)
+    F->>F: validate, create reference number
+    F->>A: move money
+    A->>A: lock accounts, check owner and balance
+    A->>A: debit and credit in one transaction
+    A-->>K: event after commit
+    A-->>F: done
+    F-->>C: success and reference number
+    K-->>H: history lines and messages
+```
 
 Result of a real run (two new customers, ₹8,000 deposited, then the transfer):
 
@@ -149,3 +194,22 @@ cd Frontend && npm test
 * If Kafka is down at the moment of a transfer, the money still moves but the history line and notification are lost. A production system would use an outbox table.
 * Services talk to each other over plain HTTP, which is fine only on one machine.
 * The Windows script has not been run.
+
+## Project structure
+
+```
+Capstone_Project/
+├── Backend/
+│   ├── common/                  shared security, errors, events
+│   ├── eureka-server/           service discovery
+│   ├── api-gateway/             single entry point
+│   ├── auth-service/
+│   ├── customer-service/
+│   ├── account-service/
+│   ├── transaction-service/
+│   ├── fund-transfer-service/
+│   ├── notification-service/
+│   └── scripts/                 start and stop
+└── Frontend/
+    └── src/                     pages, components, API client
+```
