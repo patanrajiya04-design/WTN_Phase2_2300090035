@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useAuth } from "../auth.jsx";
+import { DEMO } from "../demo.js";
 import Notice from "../components/Notice.jsx";
 import { Column, Laurel, Pediment } from "../components/Ornaments.jsx";
 
@@ -51,6 +52,13 @@ export default function Login() {
           {register ? "I already have a login" : "New customer? Register"}
         </button>
       </form>
+          {DEMO && (
+            <div className="row demo-entry">
+              {[["asha", "Enter as customer"], ["admin", "Enter as admin"]].map(([username, label]) => (
+                <button key={username} type="button" className="secondary" onClick={() => signIn("login", { username })}>{label}</button>
+              ))}
+            </div>
+          )}
         </div>
         <Column />
       </div>

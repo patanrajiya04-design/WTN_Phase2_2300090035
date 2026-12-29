@@ -49,6 +49,8 @@ A secure banking application where customers manage accounts, transfer money and
 
 **[Read the project guide →](Capstone_Project/README.md)**
 
+**[Open the live demo →](https://patanrajiya04-design.github.io/WTN_Phase2_230090035/)** (frontend with made-up data, no backend)
+
 ## Lab practice exercises
 
 | Days | Topic |

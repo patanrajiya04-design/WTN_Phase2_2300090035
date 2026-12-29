@@ -1,3 +1,5 @@
+import { DEMO } from "./demo.js";
+
 // Every call goes through the API gateway (/api). The JWT is added to each request.
 export const session = {
   get: () => JSON.parse(sessionStorage.getItem("bank-user") || "null"),
@@ -7,6 +9,7 @@ export const session = {
 
 export async function api(path, { method = "GET", body } = {}) {
   const user = session.get();
+  if (DEMO) return (await import("./demoApi.js")).demoApi(path, { method, body }, user);
   const response = await fetch("/api" + path, {
     method,
     headers: {

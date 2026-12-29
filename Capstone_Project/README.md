@@ -16,6 +16,8 @@ A secure banking application built with a **React** frontend and **Spring Boot m
 
 > **Case study:** a customer transfers ₹5,000 from one account to another. The system validates the balance, processes the transaction and generates a reference number.
 
+> **[Open the live demo](https://patanrajiya04-design.github.io/WTN_Phase2_230090035/)** — the frontend with made-up data, running entirely in your browser. There is no server, database or Kafka behind it; to see the real backend, follow [Run it](#4-run-it).
+
 ## Contents
 
 [Features](#features) · [Screenshots](#screenshots) · [Architecture](#1-architecture) · [Transfer flow](#2-the-case-study-transfer-5000) · [Install](#3-install-once) · [Run](#4-run-it) · [Logins](#5-logins) · [API](#6-api-all-through-httplocalhost8080api) · [Security](#7-security) · [Tests](#8-tests) · [Limits](#9-known-limits) · [Structure](#project-structure)

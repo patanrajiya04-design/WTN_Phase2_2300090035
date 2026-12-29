@@ -1,0 +1,39 @@
+# Publishes the frontend demo (made-up data, no backend) to GitHub Pages.
+name: Publish demo
+on:
+  push:
+    branches: [main]
+    paths: ["Capstone_Project/Frontend/**", ".github/workflows/demo.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    defaults:
+      run:
+        working-directory: Capstone_Project/Frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm test
+      - run: npm run build -- --base=/${{ github.event.repository.name }}/
+        env:
+          VITE_DEMO: "true"
+      - run: cp dist/index.html dist/404.html   # so page addresses work after a refresh
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: Capstone_Project/Frontend/dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
